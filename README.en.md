@@ -62,7 +62,7 @@ Create an account, fill in your product name, URL, and a one-line description, t
 | 9sites | [9sites.net](https://www.9sites.net/) | Human-edited web directory; free listing |
 | Idoras | [idoras.com](https://idoras.com/backlink-generator) | Backlink generator |
 | Lead.dev | [lead.dev](https://lead.dev/dashboard/products) | Product showcase |
-| CodeTrendy | [codetrendy.com](https://codetrendy.com/) | Directory of new startups, dev tools and online products; reviewed; the free listing needs a badge on your site and waits a week or more, paid from $19 |
+| CodeTrendy | [codetrendy.com](https://codetrendy.com/) | Directory of new startups, dev tools and online products; reviewed; the free listing needs a badge on your site and waits 30 days or more, paid from $21 |
 | Sopilot | [sopilot.net](https://sopilot.net/zh/submitdir) | Aggregated directory submission entry |
 | Google Form entry | [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeuaZvj-s7KkI5Zp41q9LX0i9suH61c7JR2qe6sBdDtP9r9Sg/viewform) | Some directories collect submissions through a Google Form |
 

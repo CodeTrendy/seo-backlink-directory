@@ -62,7 +62,7 @@
 | 9sites | [9sites.net](https://www.9sites.net/) | 人工编辑的网页目录，免费收录 |
 | Idoras | [idoras.com](https://idoras.com/backlink-generator) | 外链生成器 |
 | Lead.dev | [lead.dev](https://lead.dev/dashboard/products) | 产品展示 |
-| CodeTrendy | [codetrendy.com](https://codetrendy.com/) | 新创业项目、开发者工具和在线产品目录；需审核；免费收录需在自己网站挂徽章并排队一周以上，付费 $19 起 |
+| CodeTrendy | [codetrendy.com](https://codetrendy.com/) | 新创业项目、开发者工具和在线产品目录；需审核；免费收录需在自己网站挂徽章并排队 30 天以上，付费 $21 起 |
 | Sopilot | [sopilot.net](https://sopilot.net/zh/submitdir) | 目录站聚合提交入口 |
 | Google Form 类入口 | [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeuaZvj-s7KkI5Zp41q9LX0i9suH61c7JR2qe6sBdDtP9r9Sg/viewform) | 部分目录站用 Google Form 收集提交 |
 
